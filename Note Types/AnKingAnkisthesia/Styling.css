@@ -169,19 +169,19 @@ a[href="#"] {
 /* NM DEFAULT TEXT COLOR*/
 .nightMode.card,
 .night_mode .card {
-    color: #FFFAFA !important;
+    color: #FFFAFA;
 }
 
 /* NM BACKGROUND COLOR*/
 .nightMode.card,
 .night_mode .card {
-    background-color: #272828 !important;
+    background-color: #272828;
 }
 
 /* NM CLOZE COLOR */
 .nightMode .cloze,
 .night_mode .cloze {
-    color: #4297F9 !important;
+    color: #4297F9;
 }
 
 /* NM "EXTRA" FIELD COLOR */
@@ -193,7 +193,7 @@ a[href="#"] {
 /* NM HINT COLOR */
 .nightMode a[href="#"],
 .night_mode a[href="#"] {
-    color: #4297F9 !important;
+    color: #4297F9;
 }
 
 /* NM HINT REVEAL COLOR */
