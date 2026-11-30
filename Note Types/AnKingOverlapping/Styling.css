@@ -120,19 +120,19 @@ a[href^="javascript:"] {
 /* NM Default Text Color */
 .nightMode.card,
 .night_mode .card {
-  color: #FFFAFA !important;
+  color: #FFFAFA;
 }
 
 /* NM Background Color */
 .nightMode.card,
 .night_mode .card {
-  background-color: #272828 !important;
+  background-color: #272828;
 }
 
 /* NM Back Side Text Color */
 .nightMode #back,
 .night_mode #back {
-  color: #FFFAFA !important;
+  color: #FFFAFA;
 }
 
 /* NM "Extra" Field Color */
@@ -150,7 +150,7 @@ a[href^="javascript:"] {
 /* NM Cloze Color */
 .nightMode .cloze, .nightMode .cloze b, .nightMode .cloze u, .nightMode .cloze i,
 .night_mode .cloze, .night_mode .cloze b, .night_mode .cloze u, .night_mode .cloze i {
-  color: #4297F9 !important;
+  color: #4297F9;
 }
 
 /* ~~~~~COLOR ACCENTS FOR BOLD-ITALICS-UNDERLINE~~~~~~*/
