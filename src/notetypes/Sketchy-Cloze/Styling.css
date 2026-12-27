@@ -130,31 +130,31 @@ a[href^="javascript:"] {
 /* NM Default Text Color */
 .nightMode.card,
 .night_mode .card {
-  color: #FFFAFA !important;
+  color: #FFFAFA;
 }
 
 /* NM Background Color */
 .nightMode.card,
 .night_mode .card {
-  background-color: #272828 !important;
+  background-color: #272828;
 }
 
 /* NM Cloze Color */
 .nightMode .cloze,
 .night_mode .cloze {
-  color: #0088FA !important;
+  color: #0088FA;
 }
 
 /* NM One by One Cloze Color */
 .nightMode .cloze.one-by-one,
 .night_mode .cloze.one-by-one {
-    color: #009400 !important;
+    color: #009400;
 }
 
 /* NM One by One Cloze Hint Color */
 .nightMode .cloze-hint,
 .night_mode .cloze-hint {
-    color: #009400 !important;
+    color: #009400;
 }
 
 /* NM "Extra" Field Color */

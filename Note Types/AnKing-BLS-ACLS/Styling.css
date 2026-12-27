@@ -187,31 +187,31 @@ a[href^="javascript:"] {
 /* NM Default Text Color */
 .nightMode.card,
 .night_mode .card {
-  color: #FFFAFA !important;
+  color: #FFFAFA;
 }
 
 /* NM Background Color */
 .nightMode.card,
 .night_mode .card {
-  background-color: #272828 !important;
+  background-color: #272828;
 }
 
 /* NM Cloze Color */
 .nightMode .cloze, .nightMode .cloze b, .nightMode .cloze u, .nightMode .cloze i,
 .night_mode .cloze, .night_mode .cloze b, .night_mode .cloze u, .night_mode .cloze i {
-  color: #4297F9 !important;
+  color: #4297F9;
 }
 
 /* NM One by One Cloze Color */
 .nightMode .cloze.one-by-one, .nightMode .cloze.one-by-one b, .nightMode .cloze.one-by-one u, .nightMode .cloze.one-by-one i,
 .night_mode .cloze.one-by-one, .night_mode .cloze.one-by-one b, .night_mode .cloze.one-by-one u, .night_mode .cloze.one-by-one i {
-    color: #009400 !important;
+    color: #009400;
 }
 
 /* NM One by One Cloze Hint Color */
 .nightMode .cloze-hint, .nightMode .cloze-hint b, .nightMode .cloze-hint u, .nightMode .cloze-hint i,
 .night_mode .cloze-hint, .night_mode .cloze-hint b, .night_mode .cloze-hint u, .night_mode .cloze-hint i {
-    color: #009400 !important;
+    color: #009400;
 }
 
 /* NM "Extra" Field Color */
