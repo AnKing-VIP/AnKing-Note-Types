@@ -1,12 +1,12 @@
 name: Build Note Type
 
+# Don't add a pull_request trigger: ./build stamps the current commit hash into the
+# templates, so every run pushes a commit, and on a PR that commit queues another run
+# for approval. GITHUB_TOKEN commits don't trigger push runs.
 on:
   push:
     branches:
-      - "*"
-  pull_request:
-    branches:
-      - "*"
+      - "**"
 
 jobs:
   build:
